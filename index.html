@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WestWood â€“ KI-Katalysator â€“ Dominik Schwier</title>
+<title>WestWood – KI-Katalysator – Dominik Schwier</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
 html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;user-select:none;background:#f4f4f4;background-image:url('hintergrundlabor2.png');background-size:contain;background-position:center bottom;background-repeat:no-repeat;}
 
-/* â•â• INTRO â•â• */
+/* ══ INTRO ══ */
 #intro{
   position:fixed;inset:0;z-index:999;
   background:#0a180a;
@@ -72,7 +72,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   opacity:0;animation:fadeUp .5s ease 2s forwards;
 }
 
-/* â”€â”€ ITEMS â”€â”€ */
+/* ── ITEMS ── */
 .item{
   width:90px;height:90px;background:white;
   border-radius:16px;border:3px solid #bbb;
@@ -93,7 +93,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   box-shadow:0 4px 20px rgba(0,0,0,.12);
 }
 
-/* â”€â”€ MIX BUTTON â”€â”€ */
+/* ── MIX BUTTON ── */
 #btn-row{
   position:fixed;bottom:150px;left:50%;transform:translateX(-50%);
   display:flex;gap:12px;z-index:50;
@@ -120,7 +120,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   50%{box-shadow:0 5px 32px rgba(80,200,80,.8);}
 }
 
-/* â”€â”€ SLOT DOTS â”€â”€ */
+/* ── SLOT DOTS ── */
 .slot-dot{
   width:13px;height:13px;border-radius:50%;
   border:2.5px solid #888;background:white;
@@ -128,7 +128,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 }
 .slot-dot.filled{background:#3a9a3a;border-color:#2a7a2a;}
 
-/* â”€â”€ DROP ZONES â”€â”€ */
+/* ── DROP ZONES ── */
 .drop-zone{
   position:absolute;border-radius:10px;
   border:3px dashed transparent;
@@ -138,7 +138,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 .drop-zone.over-ok {border:3px solid #22dd55 !important;background:rgba(34,221,85,.18) !important;box-shadow:0 0 22px rgba(34,221,85,.6) !important;}
 .drop-zone.over-bad{border:3px solid #ee2233 !important;background:rgba(238,34,51,.18) !important;box-shadow:0 0 22px rgba(238,34,51,.6) !important;}
 
-/* â”€â”€ RESULT OVERLAY â”€â”€ */
+/* ── RESULT OVERLAY ── */
 #result-overlay{
   position:fixed;inset:0;z-index:200;
   display:flex;align-items:center;justify-content:center;
@@ -164,7 +164,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 }
 #result-btn:hover{transform:scale(1.06);background:#5ab85a;}
 
-/* â”€â”€ BEWERBUNG PAGE â”€â”€ */
+/* ── BEWERBUNG PAGE ── */
 #bewerbung{
   position:fixed;inset:0;z-index:300;
   background:#f5f0e6;overflow-y:auto;
@@ -233,7 +233,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 .bew-pdf-btn{background:#1a5c1a;color:#fff;border:none;border-radius:24px;padding:11px 24px;font-size:10pt;font-weight:800;cursor:pointer;font-family:inherit;text-decoration:none;white-space:nowrap;transition:background .2s;}
 .bew-pdf-btn:hover{background:#145014;}
 
-/* â”€â”€ CHEMIST WOBBLE â”€â”€ */
+/* ── CHEMIST WOBBLE ── */
 @keyframes chemistWobble {
   0%,100%{ transform:rotate(0deg); }
   18%    { transform:rotate(6deg); }
@@ -247,7 +247,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   animation:chemistWobble .75s ease-out;
 }
 
-/* â”€â”€ SMOKE / SHAKE â”€â”€ */
+/* ── SMOKE / SHAKE ── */
 .smoke-p{
   position:fixed;z-index:199;pointer-events:none;font-size:54px;
   animation:smokeUp 1.5s ease-out forwards;
@@ -267,13 +267,13 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 }
 .shaking{animation:shake .6s ease-out;}
 
-/* â”€â”€ BUBBLES â”€â”€ */
+/* ── BUBBLES ── */
 @keyframes bubbleRise{
   0%{opacity:.75;transform:translate(0,0) scale(1);}
   100%{opacity:0;transform:translate(var(--dx,0px),-130px) scale(1.4);}
 }
 
-/* â”€â”€ INSTRUCTIONS â”€â”€ */
+/* ── INSTRUCTIONS ── */
 #instructions{
   position:fixed;top:14px;left:50%;transform:translateX(-50%);
   background:rgba(255,255,255,.92);border-radius:16px;
@@ -286,7 +286,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 </head>
 <body>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• INTRO â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ INTRO ══════════════════════ -->
 <div id="intro" onclick="introNext()">
 
   <!-- WestWood Logo -->
@@ -298,17 +298,17 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
     <div class="intro-seg" id="iseg-0">Guten Tag.</div>
     <div class="intro-seg" id="iseg-1">Hier versteckt sich eine Bewerbung.</div>
     <div class="intro-seg" id="iseg-2">Aber man soll ja niemanden unterfordern,</div>
-    <div class="intro-seg" id="iseg-3">daher ist vorher ein kleines RÃ¤tsel zu absolvieren.</div>
+    <div class="intro-seg" id="iseg-3">daher ist vorher ein kleines Rätsel zu absolvieren.</div>
     <div class="intro-seg" id="iseg-4">Dieses wurde der Stelle entsprechend komplett mit KI erstellt.</div>
     <div class="intro-seg" id="iseg-5" style="margin-top:12px;font-weight:700;">Zum Beginnen bitte klicken.</div>
   </div>
 
-  <div id="intro-cta">â€” Klicken um fortzufahren â€”</div>
-  <div id="intro-esc">Esc Â· Intro Ã¼berspringen</div>
+  <div id="intro-cta">— Klicken um fortzufahren —</div>
+  <div id="intro-esc">Esc · Intro überspringen</div>
 
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• LAB BACKGROUND â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ LAB BACKGROUND ══════════════════════ -->
 <!-- background via CSS background-image -->
 <svg style="display:none;"
      viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
@@ -319,20 +319,20 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
     </linearGradient>
   </defs>
 
-  <!-- â”€â”€ WALL (teal) â”€â”€ -->
+  <!-- ── WALL (teal) ── -->
   <rect width="1440" height="900" fill="url(#wallGrad)"/>
   <!-- ceiling strip (lighter) -->
   <rect width="1440" height="30" fill="#68d8d8"/>
   <!-- baseboard -->
   <rect y="574" width="1440" height="20" fill="#2a9898" stroke="#1a7878" stroke-width="2"/>
 
-  <!-- â”€â”€ FLUORESCENT CEILING LIGHT â”€â”€ -->
+  <!-- ── FLUORESCENT CEILING LIGHT ── -->
   <rect x="540" y="0" width="360" height="20" rx="0" fill="#d8d8d8" stroke="#444" stroke-width="2.5"/>
   <rect x="548" y="20" width="344" height="14" rx="3" fill="#ffffee" stroke="#aaa" stroke-width="2"/>
   <rect x="540" y="0" width="18" height="34" rx="2" fill="#bbbbbb" stroke="#444" stroke-width="2"/>
   <rect x="882" y="0" width="18" height="34" rx="2" fill="#bbbbbb" stroke="#444" stroke-width="2"/>
 
-  <!-- â”€â”€ FLOOR (light grey linoleum) â”€â”€ -->
+  <!-- ── FLOOR (light grey linoleum) ── -->
   <rect y="594" width="1440" height="306" fill="#c4cccc"/>
   <g stroke="#b4bcbc" stroke-width="1.5" opacity=".8">
     <line x1="0" y1="642" x2="1440" y2="642"/><line x1="0" y1="690" x2="1440" y2="690"/>
@@ -347,7 +347,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
     <line x1="1248" y1="594" x2="1248" y2="900"/><line x1="1344" y1="594" x2="1344" y2="900"/>
   </g>
 
-  <!-- â”€â”€ LAB BENCH â”€â”€ -->
+  <!-- ── LAB BENCH ── -->
   <rect x="46" y="488" width="1348" height="106" rx="4" fill="#e4e4e4" stroke="#333" stroke-width="3"/>
   <rect x="46" y="484" width="1348" height="16" rx="3" fill="#f5f5f5" stroke="#333" stroke-width="3"/>
   <!-- drawers -->
@@ -367,7 +367,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   <rect x="1026" y="592" width="26" height="120" rx="4" fill="#cccccc" stroke="#333" stroke-width="2.5"/>
   <rect x="1346" y="592" width="26" height="120" rx="4" fill="#cccccc" stroke="#333" stroke-width="2.5"/>
 
-  <!-- â”€â”€ DOOR (centre back) â”€â”€ -->
+  <!-- ── DOOR (centre back) ── -->
   <rect x="590" y="90" width="260" height="402" rx="6" fill="#d4c88a" stroke="#333" stroke-width="3.5"/>
   <rect x="606" y="106" width="98" height="130" rx="4" fill="#c8ba7c" stroke="#333" stroke-width="2.5"/>
   <rect x="736" y="106" width="98" height="130" rx="4" fill="#c8ba7c" stroke="#333" stroke-width="2.5"/>
@@ -376,7 +376,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   <circle cx="616" cy="308" r="11" fill="#c8a020" stroke="#333" stroke-width="2.5"/>
   <circle cx="616" cy="308" r="4.5" fill="#e8c040"/>
 
-  <!-- â”€â”€ WINDOW (bright sky) â”€â”€ -->
+  <!-- ── WINDOW (bright sky) ── -->
   <rect x="880" y="60" width="312" height="224" rx="8" fill="#90ccee" stroke="#333" stroke-width="3.5"/>
   <rect x="890" y="68" width="136" height="96" rx="3" fill="#b0e0ff" stroke="#333" stroke-width="2.5"/>
   <rect x="890" y="170" width="136" height="96" rx="3" fill="#b0e0ff" stroke="#333" stroke-width="2.5"/>
@@ -397,7 +397,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   <ellipse cx="1130" cy="284" rx="18" ry="8" fill="#9B6B20" stroke="#333" stroke-width="2"/>
   <path d="M 1121 282 Q 1118 256 1130 250 Q 1138 266 1124 282Z" fill="#28aa28" stroke="#1a7a1a" stroke-width="2.5"/>
 
-  <!-- â”€â”€ SHELVES LEFT â”€â”€ -->
+  <!-- ── SHELVES LEFT ── -->
   <rect x="46" y="118" width="314" height="16" rx="3" fill="#c8a050" stroke="#333" stroke-width="3"/>
   <rect x="46" y="244" width="314" height="16" rx="3" fill="#c8a050" stroke="#333" stroke-width="3"/>
   <!-- brackets -->
@@ -438,27 +438,27 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   <rect x="234" y="212" width="16" height="32" rx="5" fill="#228888" stroke="#222" stroke-width="2.5"/>
   <rect x="260" y="208" width="20" height="36" rx="5" fill="#886622" stroke="#222" stroke-width="2.5"/>
 
-  <!-- â”€â”€ WESTWOOD POSTER â”€â”€ -->
+  <!-- ── WESTWOOD POSTER ── -->
   <g transform="rotate(-1 658 162)">
     <rect x="492" y="68" width="332" height="200" rx="6" fill="rgba(0,0,0,.2)" transform="translate(4,5)"/>
     <rect x="492" y="68" width="332" height="200" rx="6" fill="white" stroke="#333" stroke-width="3"/>
     <rect x="492" y="68" width="332" height="52" rx="6" fill="#1a6a1a" stroke="#333" stroke-width="3"/>
     <rect x="492" y="108" width="332" height="12" fill="#1a6a1a"/>
-    <text x="658" y="100" font-family="Arial" font-weight="900" font-size="24" fill="white" text-anchor="middle">WestWoodÂ®</text>
+    <text x="658" y="100" font-family="Arial" font-weight="900" font-size="24" fill="white" text-anchor="middle">WestWood®</text>
     <line x1="510" y1="128" x2="806" y2="128" stroke="#ddd" stroke-width="1"/>
-    <text x="658" y="147" font-family="Arial" font-size="13" fill="#222" text-anchor="middle" font-weight="700">PMMA + Wekat 900 = HÃ¤rtungsreaktion</text>
+    <text x="658" y="147" font-family="Arial" font-size="13" fill="#222" text-anchor="middle" font-weight="700">PMMA + Wekat 900 = Härtungsreaktion</text>
     <text x="658" y="165" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Reaktionszeit: ~15 Min  |  Haltbarkeit: 25 Jahre</text>
-    <text x="658" y="182" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Temperaturbereich: âˆ’10 Â°C bis +80 Â°C</text>
+    <text x="658" y="182" font-family="Arial" font-size="12" fill="#444" text-anchor="middle">Temperaturbereich: −10 °C bis +80 °C</text>
     <line x1="510" y1="191" x2="806" y2="191" stroke="#ddd" stroke-width="1"/>
-    <text x="658" y="205" font-family="Arial" font-size="11" fill="#666" text-anchor="middle">Frauenkirche Â· LandungsbrÃ¼cken Â· Holocaust-Mahnmal</text>
-    <text x="658" y="221" font-family="Arial" font-size="10" fill="#888" text-anchor="middle" font-style="italic">Seit 1999 â€” Steinrestaurierung mit System</text>
+    <text x="658" y="205" font-family="Arial" font-size="11" fill="#666" text-anchor="middle">Frauenkirche · Landungsbrücken · Holocaust-Mahnmal</text>
+    <text x="658" y="221" font-family="Arial" font-size="10" fill="#888" text-anchor="middle" font-style="italic">Seit 1999 — Steinrestaurierung mit System</text>
     <circle cx="497" cy="72" r="7" fill="#ee2222" stroke="#333" stroke-width="2"/>
     <circle cx="820" cy="72" r="7" fill="#ee2222" stroke="#333" stroke-width="2"/>
     <circle cx="497" cy="72" r="3" fill="white" opacity=".6"/>
     <circle cx="820" cy="72" r="3" fill="white" opacity=".6"/>
   </g>
 
-  <!-- â”€â”€ PERIODIC TABLE â”€â”€ -->
+  <!-- ── PERIODIC TABLE ── -->
   <g transform="rotate(1 1236 186)">
     <rect x="1090" y="82" width="292" height="210" rx="5" fill="rgba(0,0,0,.15)" transform="translate(4,5)"/>
     <rect x="1090" y="82" width="292" height="210" rx="5" fill="white" stroke="#333" stroke-width="3"/>
@@ -484,7 +484,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
     <text x="1112" y="121" font-size="8" fill="#333" font-family="monospace" font-weight="bold">He</text>
     <text x="1099" y="134" font-size="8" fill="#333" font-family="monospace">Li</text>
     <text x="1099" y="147" font-size="8" fill="#333" font-family="monospace">Na</text>
-    <!-- KI element â€” bright -->
+    <!-- KI element — bright -->
     <rect x="1350" y="185" width="24" height="16" fill="#22cc22" stroke="#1a7a1a" stroke-width="2" rx="1"/>
     <text x="1362" y="197" font-size="9" font-weight="bold" fill="white" font-family="monospace" text-anchor="middle">KI</text>
     <circle cx="1094" cy="86" r="6" fill="#ee2222" stroke="#333" stroke-width="2"/>
@@ -494,7 +494,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   </g>
 </svg>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• CHEMIST CHARACTER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ CHEMIST CHARACTER ══════════════════════ -->
 <div id="chemist-wrap" style="position:fixed;left:calc(50% + 30px);bottom:220px;z-index:9;width:310px;height:484px;overflow:visible;">
   <svg width="100%" height="100%" viewBox="0 0 250 390" xmlns="http://www.w3.org/2000/svg" style="overflow:visible;">
     <!-- shadow -->
@@ -613,7 +613,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
     <ellipse cx="172" cy="138" rx="15" ry="9" fill="#ff9999" opacity=".3"/>
 
 
-    <!-- â•â• GLASSES LAYERS (hidden, shown on drop) â•â• -->
+    <!-- ══ GLASSES LAYERS (hidden, shown on drop) ══ -->
     <!-- Safety goggles (Lab style, no temples) -->
     <g id="glasses-safety" opacity="0" style="transition:opacity .4s">
       <!-- Outer goggle housing -->
@@ -653,7 +653,7 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   </div>
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• BEAKER â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ BEAKER ══════════════════════ -->
 <div id="beaker-wrap" style="position:fixed;left:calc(50% - 95px);bottom:210px;z-index:10;width:190px;height:290px;filter:drop-shadow(0 6px 18px rgba(80,140,255,.55)) drop-shadow(0 2px 6px rgba(0,0,0,.35));">
   <svg width="190" height="290" viewBox="0 0 190 290" xmlns="http://www.w3.org/2000/svg">
     <defs>
@@ -701,12 +701,12 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   </div>
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• INSTRUCTIONS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ INSTRUCTIONS ══════════════════════ -->
 <div id="instructions">
-  ðŸ§ª Ziehe die richtigen Zutaten ins Reagenzglas â€” und setz dem Chemiker die richtige Brille auf!
+  🧪 Ziehe die richtigen Zutaten ins Reagenzglas — und setz dem Chemiker die richtige Brille auf!
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• ITEMS SHELF â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ ITEMS SHELF ══════════════════════ -->
 <div id="shelf">
 
   <!-- PMMA -->
@@ -820,13 +820,13 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
 
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• BUTTONS â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ BUTTONS ══════════════════════ -->
 <div id="btn-row">
-  <button id="mix-btn">âš—ï¸ Mischen!</button>
-  <button id="reset-btn">â†º ZurÃ¼cksetzen</button>
+  <button id="mix-btn">⚗️ Mischen!</button>
+  <button id="reset-btn">↺ Zurücksetzen</button>
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• RESULT OVERLAY â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ RESULT OVERLAY ══════════════════════ -->
 <div id="result-overlay">
   <div id="result-box">
     <div id="result-emoji"></div>
@@ -836,27 +836,27 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
   </div>
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• BEWERBUNG PAGE â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ BEWERBUNG PAGE ══════════════════════ -->
 <div id="bewerbung">
 
-  <!-- â”€â”€ NAV â”€â”€ -->
+  <!-- ── NAV ── -->
   <nav id="bew-nav">
     <a href="#bew-anschreiben" class="bew-tab active" onclick="setTab(this)">Anschreiben</a>
     <a href="#bew-lebenslauf"  class="bew-tab"        onclick="setTab(this)">Lebenslauf</a>
     <a href="#bew-zeugnisse"   class="bew-tab"        onclick="setTab(this)">Zeugnisse</a>
-    <a href="Bewerbung Dominik Schwier.pdf" target="_blank" class="bew-tab bew-tab-pdf">ðŸ“„ VollstÃ¤ndige Bewerbung</a>
-    <button class="bew-back" onclick="document.getElementById('bewerbung').classList.remove('show')">â† ZurÃ¼ck</button>
+    <a href="Bewerbung Dominik Schwier.pdf" target="_blank" class="bew-tab bew-tab-pdf">📄 Vollständige Bewerbung</a>
+    <button class="bew-back" onclick="document.getElementById('bewerbung').classList.remove('show')">← Zurück</button>
   </nav>
 
-  <!-- â•â• SECTION 1: ANSCHREIBEN â•â• -->
+  <!-- ══ SECTION 1: ANSCHREIBEN ══ -->
   <section id="bew-anschreiben" class="bew-section">
     <div class="bew-inner">
       <div class="bew-header">
         <div>
           <div class="bew-name">Dominik Schwier</div>
           <div class="bew-contact">
-            Albert-Schweitzer-StraÃŸe 1 Â· 32549 Bad Oeynhausen<br>
-            016099194715 Â· dominik@schwier.me
+            Albert-Schweitzer-Straße 1 · 32549 Bad Oeynhausen<br>
+            016099194715 · dominik@schwier.me
           </div>
         </div>
       </div>
@@ -872,28 +872,28 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
       </div>
 
       <div style="font-size:11pt;font-weight:800;color:#1a5c1a;margin-bottom:22px;">
-        Bewerbung als KI-â€žKatalysator"
+        Bewerbung als KI-„Katalysator"
       </div>
 
       <div class="bew-body">
         <p>Sehr geehrter Herr Westphal, liebes WestWood-Team,</p>
-        <p>nachdem mir Ihr Mitarbeiter Maik Borgmann von dieser Stelle erzÃ¤hlt hatte, musste ich gleich schauen, was es damit auf sich hat. Die Anzeige hat mein Interesse sofort geweckt, und da ich mich gerade aktiv auf Jobsuche befinde und dabei bewusst Ã¼ber den Tellerrand meines bisherigen Marketing-Weges hinausschaue, mÃ¶chte ich meinen Hut in den Ring werfen.</p>
+        <p>nachdem mir Ihr Mitarbeiter Maik Borgmann von dieser Stelle erzählt hatte, musste ich gleich schauen, was es damit auf sich hat. Die Anzeige hat mein Interesse sofort geweckt, und da ich mich gerade aktiv auf Jobsuche befinde und dabei bewusst über den Tellerrand meines bisherigen Marketing-Weges hinausschaue, möchte ich meinen Hut in den Ring werfen.</p>
         <h3>Was ich mitbringe</h3>
-        <p>Ich bin kein KI-Forscher und habe auch keinen Master in angewandter KI. Was ich habe: Ã¼ber zehn Jahre in Marketing- und Kommunikationsabteilungen von Startups Ã¼ber MittelstÃ¤ndler bis zum internationalen Konzern. Diese Bandbreite hat mir eine Sache beigebracht: Ich erkenne schnell, wo ein Werkzeug echten Unterschied macht und wo es nur gut aussieht auf der Folie. Ein paar KI-Zertifikate habe ich nebenbei aber dennoch eingesammelt.</p>
-        <p>Genau das mÃ¶chte ich bei Ihnen einbringen. KI nicht als Selbstzweck, sondern als Katalysator, um beim Bild zu bleiben. Ich mÃ¶chte mit Ihnen zusammen herausfinden, wo KI bei WestWood wirklich greift: in internen Prozessen, in der Kundenkommunikation, in der Fachverarbeiter-Betreuung auf der Baustelle. Und dann nicht eine Roadmap bauen, sondern anfangen. Dass das keine leere Phrase ist, habe ich bei Audio Service bewiesen: Ich habe dort von Grund auf ein firmeneigenes Film- und Aufnahmestudio aufgebaut, um eigene Werbeaufnahmen zu realisieren. Genau diese Hands-on-MentalitÃ¤t bringe ich mit. Meine Erfahrung in der Schulung von Kunden und Kollegen macht es mir auÃŸerdem leicht, andere durch Workshops, Sprechstunden oder Seminare auf diesem Weg mitzunehmen.</p>
+        <p>Ich bin kein KI-Forscher und habe auch keinen Master in angewandter KI. Was ich habe: über zehn Jahre in Marketing- und Kommunikationsabteilungen von Startups über Mittelständler bis zum internationalen Konzern. Diese Bandbreite hat mir eine Sache beigebracht: Ich erkenne schnell, wo ein Werkzeug echten Unterschied macht und wo es nur gut aussieht auf der Folie. Ein paar KI-Zertifikate habe ich nebenbei aber dennoch eingesammelt.</p>
+        <p>Genau das möchte ich bei Ihnen einbringen. KI nicht als Selbstzweck, sondern als Katalysator, um beim Bild zu bleiben. Ich möchte mit Ihnen zusammen herausfinden, wo KI bei WestWood wirklich greift: in internen Prozessen, in der Kundenkommunikation, in der Fachverarbeiter-Betreuung auf der Baustelle. Und dann nicht eine Roadmap bauen, sondern anfangen. Dass das keine leere Phrase ist, habe ich bei Audio Service bewiesen: Ich habe dort von Grund auf ein firmeneigenes Film- und Aufnahmestudio aufgebaut, um eigene Werbeaufnahmen zu realisieren. Genau diese Hands-on-Mentalität bringe ich mit. Meine Erfahrung in der Schulung von Kunden und Kollegen macht es mir außerdem leicht, andere durch Workshops, Sprechstunden oder Seminare auf diesem Weg mitzunehmen.</p>
         <p>Einen Bonus-Hebel bringe ich noch mit: Wenn irgendwann im Marketing Bedarf entstehen sollte, bin ich auch dort zu Hause und kann aushelfen. Brand Management, B2B-Kampagnen, Content-Produktion sind mein Fundament, auf dem die Handhabung von KI erst gewachsen ist.</p>
-        <p>Mein spannendstes KI-Experiment? Da Sie dies hier lesen, haben Sie erfolgreich daran teilgenommen. Ob es auch fÃ¼r mich erfolgreich war oder gescheitert ist, das entscheiden Sie.</p>
+        <p>Mein spannendstes KI-Experiment? Da Sie dies hier lesen, haben Sie erfolgreich daran teilgenommen. Ob es auch für mich erfolgreich war oder gescheitert ist, das entscheiden Sie.</p>
         <p>Ich freue mich auf Ihre Antwort.</p>
       </div>
 
       <div style="margin-top:38px;font-size:10.5pt;">
-        <p>Mit freundlichen GrÃ¼ÃŸen</p>
+        <p>Mit freundlichen Grüßen</p>
         <p style="font-weight:800;font-size:12pt;margin-top:24px;">Dominik Schwier</p>
       </div>
     </div>
   </section>
 
-  <!-- â•â• SECTION 2: LEBENSLAUF â•â• -->
+  <!-- ══ SECTION 2: LEBENSLAUF ══ -->
   <section id="bew-lebenslauf" class="bew-section">
     <div class="bew-inner">
 
@@ -902,13 +902,13 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
       <div class="cv-contact-grid">
         <strong>Tel.:</strong><span>+49 160 99194715</span>
         <strong>E-Mail:</strong><span>dominik@schwier.me</span>
-        <strong>Adresse:</strong><span>Albert-Schweitzer-StraÃŸe 1, 32549 Bad Oeynhausen</span>
+        <strong>Adresse:</strong><span>Albert-Schweitzer-Straße 1, 32549 Bad Oeynhausen</span>
       </div>
 
       <!-- PROFIL -->
       <div class="cv-section">
         <div class="cv-section-label">Profil</div>
-        <p style="font-size:10.5pt;line-height:1.7;color:#333;margin:0;">Kreativer und innovativer Marketing- und Kommunikationsprofi mit langjÃ¤hriger Erfahrung in Kampagnensteuerung, crossmedialer Content-Produktion (Video, Print, Web) und Brand Management. Spezialisiert auf Medienproduktion, Onlinekommunikation und der Vermittlung komplexer Inhalte in verstÃ¤ndlicher, visueller Form fÃ¼r diverse Zielgruppen.</p>
+        <p style="font-size:10.5pt;line-height:1.7;color:#333;margin:0;">Kreativer und innovativer Marketing- und Kommunikationsprofi mit langjähriger Erfahrung in Kampagnensteuerung, crossmedialer Content-Produktion (Video, Print, Web) und Brand Management. Spezialisiert auf Medienproduktion, Onlinekommunikation und der Vermittlung komplexer Inhalte in verständlicher, visueller Form für diverse Zielgruppen.</p>
       </div>
 
       <!-- BERUFSERFAHRUNG -->
@@ -916,47 +916,47 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
         <div class="cv-section-label">Berufserfahrung</div>
 
         <div class="cv-job">
-          <div class="cv-job-title">Weiterbildung in Digitaler Kommunikation &amp; KI &nbsp;|&nbsp; 01/2026 â€“ heute</div>
+          <div class="cv-job-title">Weiterbildung in Digitaler Kommunikation &amp; KI &nbsp;|&nbsp; 01/2026 – heute</div>
           <ul>
-            <li>Weiterbildung in KI-gestÃ¼tzter Kommunikation, Automatisierung und digitaler Content-Strategie</li>
-            <li>EigenstÃ¤ndige Projektarbeit in KI-basierten Text- und Medien-Workflows sowie Erweiterung technischer Kompetenzen (Python, Nextcloud, Automatisierung)</li>
-            <li>Einsatz von KI fÃ¼r TextentwÃ¼rfe und Ideenfindung, KI-basierte Bildgenerierung mit Midjourney, Automatisierung von Content-Workflows sowie Prompt-Engineering fÃ¼r zielgruppenspezifische Kommunikation</li>
+            <li>Weiterbildung in KI-gestützter Kommunikation, Automatisierung und digitaler Content-Strategie</li>
+            <li>Eigenständige Projektarbeit in KI-basierten Text- und Medien-Workflows sowie Erweiterung technischer Kompetenzen (Python, Nextcloud, Automatisierung)</li>
+            <li>Einsatz von KI für Textentwürfe und Ideenfindung, KI-basierte Bildgenerierung mit Midjourney, Automatisierung von Content-Workflows sowie Prompt-Engineering für zielgruppenspezifische Kommunikation</li>
             <li>Parallel aktive Bewerbungsphase</li>
-            <li>Vorherige TÃ¤tigkeit endete im Zuge einer unternehmensweiten Restrukturierung</li>
+            <li>Vorherige Tätigkeit endete im Zuge einer unternehmensweiten Restrukturierung</li>
           </ul>
         </div>
 
         <div class="cv-job">
-          <div class="cv-job-title">Marketing Communication Professional &nbsp;|&nbsp; AS Audio-Service GmbH &nbsp;|&nbsp; 06/2021 â€“ 12/2025</div>
+          <div class="cv-job-title">Marketing Communication Professional &nbsp;|&nbsp; AS Audio-Service GmbH &nbsp;|&nbsp; 06/2021 – 12/2025</div>
           <ul>
             <li><strong>Kampagnensteuerung B2B &amp; B2B2C:</strong> Konzeption und Versand von Werbe- und Produktkatalogen (&gt; 5.000 Kunden)</li>
-            <li><strong>Brand Management:</strong> FÃ¼hrung und Pflege der HÃ¶rgerÃ¤temarke â€žAudio Service"</li>
-            <li><strong>Verantwortung fÃ¼r die Unternehmenswebsite &amp; Social Media:</strong> Steigerung des Traffics um +20 % in 6 Monaten</li>
-            <li><strong>Produktion von Image- und Produktvideos:</strong> in Kooperation mit Agenturen sowie intern (eigenstÃ¤ndiger Aufbau eines Aufnahmestudios)</li>
-            <li><strong>Organisation von Messeauftritten und Events:</strong> Konzeption Firmenstand, Planung Auftritt auf dem jÃ¤hrlichen Internationalen HÃ¶rakustiker-Kongress (&gt; 8.000 Besucher)</li>
+            <li><strong>Brand Management:</strong> Führung und Pflege der Hörgerätemarke „Audio Service"</li>
+            <li><strong>Verantwortung für die Unternehmenswebsite &amp; Social Media:</strong> Steigerung des Traffics um +20 % in 6 Monaten</li>
+            <li><strong>Produktion von Image- und Produktvideos:</strong> in Kooperation mit Agenturen sowie intern (eigenständiger Aufbau eines Aufnahmestudios)</li>
+            <li><strong>Organisation von Messeauftritten und Events:</strong> Konzeption Firmenstand, Planung Auftritt auf dem jährlichen Internationalen Hörakustiker-Kongress (&gt; 8.000 Besucher)</li>
           </ul>
         </div>
 
         <div class="cv-job">
-          <div class="cv-job-title">PR-Manager &nbsp;|&nbsp; Anders &amp; Rodewyk GmbH &nbsp;|&nbsp; 04/2018 â€“ 05/2021</div>
+          <div class="cv-job-title">PR-Manager &nbsp;|&nbsp; Anders &amp; Rodewyk GmbH &nbsp;|&nbsp; 04/2018 – 05/2021</div>
           <ul>
-            <li><strong>Entwicklung regionaler PR-Strategien:</strong> Steigerung der PrÃ¤senz online sowie in regionalen Medien</li>
-            <li><strong>Gestaltung von Werbematerialien fÃ¼r B2B</strong></li>
-            <li><strong>Verantwortung fÃ¼r Firmenzeitschrift â€žAR aktuell":</strong> Abonnentenanzahl &gt; 2.500</li>
+            <li><strong>Entwicklung regionaler PR-Strategien:</strong> Steigerung der Präsenz online sowie in regionalen Medien</li>
+            <li><strong>Gestaltung von Werbematerialien für B2B</strong></li>
+            <li><strong>Verantwortung für Firmenzeitschrift „AR aktuell":</strong> Abonnentenanzahl &gt; 2.500</li>
           </ul>
         </div>
 
         <div class="cv-job">
-          <div class="cv-job-title">PR-Redakteur &amp; Projektmanager &nbsp;|&nbsp; CX9 Systems GmbH &nbsp;|&nbsp; 06/2015 â€“ 03/2018</div>
+          <div class="cv-job-title">PR-Redakteur &amp; Projektmanager &nbsp;|&nbsp; CX9 Systems GmbH &nbsp;|&nbsp; 06/2015 – 03/2018</div>
           <ul>
-            <li>Erstellung von Webinhalten und Ã–ffentlichkeitsarbeit</li>
+            <li>Erstellung von Webinhalten und Öffentlichkeitsarbeit</li>
             <li>Projektmanagement bei Softwareimplementierungen</li>
             <li>Schulung und Beratung von Kunden (In- und Ausland)</li>
           </ul>
         </div>
 
         <div class="cv-job">
-          <div class="cv-job-title">Redakteur (freiberuflich) &nbsp;|&nbsp; Ungewohntes Magazin &nbsp;|&nbsp; 03/2012 â€“ 06/2013</div>
+          <div class="cv-job-title">Redakteur (freiberuflich) &nbsp;|&nbsp; Ungewohntes Magazin &nbsp;|&nbsp; 03/2012 – 06/2013</div>
           <ul>
             <li>Verfassen von Film- und TV-Kritiken</li>
             <li>Themenfindung und Mitarbeit an der inhaltlichen Gestaltung des Magazins</li>
@@ -968,12 +968,12 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
       <div class="cv-section">
         <div class="cv-section-label">Ausbildung</div>
         <div class="cv-edu-row">
-          <div><div class="cv-edu-date">10/2009 â€“ 07/2012</div><div style="font-size:9pt;color:#666;">UniversitÃ¤t Bielefeld</div></div>
-          <div><div class="cv-edu-degree">Master â€žInterdisziplinÃ¤re Medienwissenschaft"</div><div class="cv-edu-grade">Note: 1,7</div></div>
+          <div><div class="cv-edu-date">10/2009 – 07/2012</div><div style="font-size:9pt;color:#666;">Universität Bielefeld</div></div>
+          <div><div class="cv-edu-degree">Master „Interdisziplinäre Medienwissenschaft"</div><div class="cv-edu-grade">Note: 1,7</div></div>
         </div>
         <div class="cv-edu-row">
-          <div><div class="cv-edu-date">10/2004 â€“ 10/2009</div><div style="font-size:9pt;color:#666;">UniversitÃ¤t Bielefeld</div></div>
-          <div><div class="cv-edu-degree">Bachelor â€žLiteraturwissenschaft" &amp; â€žTexttechnologie"</div><div class="cv-edu-grade">Note: 2,4</div></div>
+          <div><div class="cv-edu-date">10/2004 – 10/2009</div><div style="font-size:9pt;color:#666;">Universität Bielefeld</div></div>
+          <div><div class="cv-edu-degree">Bachelor „Literaturwissenschaft" &amp; „Texttechnologie"</div><div class="cv-edu-grade">Note: 2,4</div></div>
         </div>
       </div>
 
@@ -981,14 +981,14 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
       <div class="cv-section">
         <div class="cv-section-label">Auslandserfahrung</div>
         <div class="cv-edu-row">
-          <div><div class="cv-edu-date">04/2014 â€“ 12/2014</div><div style="font-size:9pt;color:#666;">NGO-Taxi (Peru) Â· Alfa Apart (TÃ¼rkei) Â· Sundeck Gardens (Australien)</div></div>
-          <div><div class="cv-edu-degree">Marketing, Social-Media-Management, Mediendesign, Ã–ffentlichkeitsarbeit</div></div>
+          <div><div class="cv-edu-date">04/2014 – 12/2014</div><div style="font-size:9pt;color:#666;">NGO-Taxi (Peru) · Alfa Apart (Türkei) · Sundeck Gardens (Australien)</div></div>
+          <div><div class="cv-edu-degree">Marketing, Social-Media-Management, Mediendesign, Öffentlichkeitsarbeit</div></div>
         </div>
       </div>
 
       <!-- KOMPETENZEN -->
       <div class="cv-section">
-        <div class="cv-section-label">Kompetenzen &amp; FÃ¤higkeiten</div>
+        <div class="cv-section-label">Kompetenzen &amp; Fähigkeiten</div>
         <div class="cv-skills-grid">
           <div class="cv-skills-group">
             <h4>Redaktion</h4>
@@ -1027,34 +1027,34 @@ html,body{height:100%;overflow:hidden;font-family:'Segoe UI',Arial,sans-serif;us
             Textbeispiele: <a href="https://sonimundus.de/audio-service-mit-neuer-g7-plattform/" target="_blank" style="color:#1a5c1a;">Artikel 1</a>, <a href="https://www.audioservice.com/en/" target="_blank" style="color:#1a5c1a;">Artikel 2</a><br>
             <a href="https://www.youtube.com/channel/UCtT_yRVLnQfsaJixIEyU-Zw" target="_blank" style="color:#1a5c1a;">Reiseblogging-Kanal auf YouTube</a>
           </div>
-          <div><strong style="display:block;font-size:10pt;margin-bottom:6px;">Sprachen</strong>Deutsch â€“ Muttersprache<br>Englisch â€“ flieÃŸend</div>
-          <div><strong style="display:block;font-size:10pt;margin-bottom:6px;">FÃ¼hrerscheine</strong>A, B, ML</div>
-          <div><strong style="display:block;font-size:10pt;margin-bottom:6px;">Ehrenamtliches</strong>FlÃ¼chtlingshilfe bei Johanniter-Unfall-Hilfe e.V. (10/2015 â€“ 08/2016)</div>
+          <div><strong style="display:block;font-size:10pt;margin-bottom:6px;">Sprachen</strong>Deutsch – Muttersprache<br>Englisch – fließend</div>
+          <div><strong style="display:block;font-size:10pt;margin-bottom:6px;">Führerscheine</strong>A, B, ML</div>
+          <div><strong style="display:block;font-size:10pt;margin-bottom:6px;">Ehrenamtliches</strong>Flüchtlingshilfe bei Johanniter-Unfall-Hilfe e.V. (10/2015 – 08/2016)</div>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- â•â• SECTION 3: ZEUGNISSE â•â• -->
+  <!-- ══ SECTION 3: ZEUGNISSE ══ -->
   <section id="bew-zeugnisse" class="bew-section">
     <div class="bew-zeugnisse-wrap">
       <h2 style="font-size:14pt;font-weight:900;color:#1a1a1a;margin-bottom:20px;letter-spacing:1px;text-transform:uppercase;">Zeugnisse &amp; Zertifikate</h2>
       <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:40vh;gap:20px;text-align:center;">
-        <span style="font-size:52px;">ðŸ“„</span>
-        <p style="font-size:11pt;color:#555;margin:0;">Die Zeugnisse und Zertifikate sind als PDF verfÃ¼gbar:</p>
-        <a href="Zeugnisse und Zertifikate Dominik Schwier.pdf" target="_blank" class="bew-pdf-btn" style="font-size:11pt;padding:13px 28px;">Zeugnisse &amp; Zertifikate Ã¶ffnen</a>
+        <span style="font-size:52px;">📄</span>
+        <p style="font-size:11pt;color:#555;margin:0;">Die Zeugnisse und Zertifikate sind als PDF verfügbar:</p>
+        <a href="Zeugnisse und Zertifikate Dominik Schwier.pdf" target="_blank" class="bew-pdf-btn" style="font-size:11pt;padding:13px 28px;">Zeugnisse &amp; Zertifikate öffnen</a>
       </div>
       <div class="bew-pdf-banner" style="margin-top:28px;">
-        <p>Alle Unterlagen als vollstÃ¤ndige Bewerbungsmappe herunterladen oder drucken:</p>
-        <a href="Bewerbung Dominik Schwier.pdf" target="_blank" class="bew-pdf-btn">ðŸ“„ VollstÃ¤ndige Bewerbung Ã¶ffnen</a>
+        <p>Alle Unterlagen als vollständige Bewerbungsmappe herunterladen oder drucken:</p>
+        <a href="Bewerbung Dominik Schwier.pdf" target="_blank" class="bew-pdf-btn">📄 Vollständige Bewerbung öffnen</a>
       </div>
     </div>
   </section>
 
 </div>
 
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• JAVASCRIPT â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+<!-- ══════════════════════ JAVASCRIPT ══════════════════════ -->
 <script>
 'use strict';
 
@@ -1062,11 +1062,11 @@ const state = { beaker: [], glasses: null };
 let dragId = null;
 let touchEl = null, touchClone = null;
 
-// â”€â”€ ITEM EMOJIS for beaker display â”€â”€
-const EMOJIS = { pmma:'ðŸ”µ', wekat:'âšª', prozesse:'âš™ï¸', ki:'ðŸ¤–', schutzbrille:'ðŸ¥½', sonnenbrille:'ðŸ˜Ž' };
+// ── ITEM EMOJIS for beaker display ──
+const EMOJIS = { pmma:'🔵', wekat:'⚪', prozesse:'⚙️', ki:'🤖', schutzbrille:'🥽', sonnenbrille:'😎' };
 const LIQUID = { pmma:'rgba(68,136,221,.52)', wekat:'rgba(210,210,196,.6)', prozesse:'rgba(224,160,40,.52)', ki:'rgba(80,220,255,.52)' };
 
-// â”€â”€ DRAG SETUP â”€â”€
+// ── DRAG SETUP ──
 document.querySelectorAll('.item').forEach(item => {
   item.addEventListener('dragstart', e => {
     if(item.classList.contains('used')){ e.preventDefault(); return; }
@@ -1106,7 +1106,7 @@ setupZone('beaker-drop', (item, id) =>
 setupZone('glasses-drop', (item) =>
   item.dataset.type === 'glasses' && !state.glasses);
 
-// â”€â”€ BUBBLE SOUND â”€â”€
+// ── BUBBLE SOUND ──
 function playBubble() {
   try {
     const AC = window.AudioContext || window.webkitAudioContext;
@@ -1128,7 +1128,7 @@ function playBubble() {
   } catch(e) {}
 }
 
-// â”€â”€ CHEMIST WOBBLE â”€â”€
+// ── CHEMIST WOBBLE ──
 function wobbleChemist() {
   const wrap = document.getElementById('chemist-wrap');
   wrap.classList.remove('wobbling');
@@ -1152,7 +1152,7 @@ function onDrop(zoneId, id, item) {
   checkReady();
 }
 
-// â”€â”€ TOUCH SUPPORT â”€â”€
+// ── TOUCH SUPPORT ──
 document.querySelectorAll('.item').forEach(item => {
   item.addEventListener('touchstart', e => {
     if(item.classList.contains('used')) return;
@@ -1205,7 +1205,7 @@ document.querySelectorAll('.item').forEach(item => {
   });
 });
 
-// â”€â”€ VISUALS â”€â”€
+// ── VISUALS ──
 function surgeLiquid(liq, finalY, finalH) {
   // Start just below final level
   liq.style.transition = 'none';
@@ -1249,7 +1249,7 @@ function updateBeaker() {
     t.setAttribute('font-size', '24');
     t.setAttribute('text-anchor', 'middle');
     t.style.animation = 'none';
-    t.textContent = EMOJIS[id] || 'â—';
+    t.textContent = EMOJIS[id] || '●';
     svg.appendChild(t);
   });
 
@@ -1276,7 +1276,7 @@ function checkReady() {
   document.getElementById('mix-btn').classList.toggle('ready', state.beaker.length >= 2 && !!state.glasses);
 }
 
-// â”€â”€ MIX LOGIC â”€â”€
+// ── MIX LOGIC ──
 document.getElementById('mix-btn').addEventListener('click', () => {
   const bi = [...state.beaker].sort().join(',');
   if(bi === 'ki,prozesse'  && state.glasses === 'sonnenbrille') doSuccess();
@@ -1284,7 +1284,7 @@ document.getElementById('mix-btn').addEventListener('click', () => {
   else doExplosion();
 });
 
-// â”€â”€ REACTION SOUND â”€â”€
+// ── REACTION SOUND ──
 function playReaction(duration, style) {
   try {
     const AC = window.AudioContext || window.webkitAudioContext;
@@ -1330,8 +1330,8 @@ function doChemiker() {
   playReaction(1.1, 'chemiker');
   spawnBubbles('#dd3030', 14);
   setTimeout(() => showResult(
-    'ðŸ§ª',
-    'Im Grunde richtig â€” aber...',
+    '🧪',
+    'Im Grunde richtig — aber...',
     'PMMA und Wekat 900: einwandfreie Chemie, perfekte Reaktion, 25 Jahre Haltbarkeit.\n\nAber Chemiker haben wir schon genug.\n\nHier suchen wir jemanden, der KI in den Prozess einmischt. Bitte nochmal probieren.',
     'Nochmal probieren'
   ), 1100);
@@ -1343,7 +1343,7 @@ function doExplosion() {
   setTimeout(() => document.body.classList.remove('shaking'), 650);
   const liq = document.getElementById('beaker-liquid');
   liq.setAttribute('fill','rgba(90,60,20,.75)');
-  ['ðŸ’¨','ðŸ’¥','ðŸ’¨','ðŸ’¥','ðŸ’¨'].forEach((e, i) => {
+  ['💨','💥','💨','💥','💨'].forEach((e, i) => {
     setTimeout(() => {
       const s = document.createElement('div');
       s.className = 'smoke-p';
@@ -1355,7 +1355,7 @@ function doExplosion() {
     }, i * 130);
   });
   setTimeout(() => showResult(
-    'ðŸ’¥',
+    '💥',
     'Das war... nichts.',
     'Die Reaktion war unerwartet. Der Chemiker ist in Deckung gegangen.\nDas Reagenzglas ist Geschichte.\n\nBitte nochmal probieren.',
     'Nochmal probieren'
@@ -1400,7 +1400,7 @@ document.getElementById('reset-btn').addEventListener('click', () => {
   resetGame();
 });
 
-// â”€â”€ BEWERBUNG NAV â”€â”€
+// ── BEWERBUNG NAV ──
 function setTab(el) {
   document.querySelectorAll('.bew-tab').forEach(t => t.classList.remove('active'));
   el.classList.add('active');
@@ -1429,7 +1429,7 @@ document.getElementById('bewerbung').addEventListener('scroll', function() {
   });
 }, {passive:true});
 
-// â•â• INTRO LOGIC â•â•
+// ══ INTRO LOGIC ══
 (function(){
   const SEGS = 6;
   let step = 0;
